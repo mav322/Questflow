@@ -1,7 +1,7 @@
 {
   "name": "questflow-frontend",
   "version": "2.1.0",
-  "description": "QuestFlow — Automated SDLC Governance, AST Code Health, and Repository Intelligence Web Cockpit",
+  "description": "Node.js static server and API proxy for the QuestFlow SDLC compliance checker",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
@@ -10,22 +10,17 @@
   },
   "keywords": [
     "sdlc",
-    "governance",
-    "compliance",
     "code-audit",
     "repository-scanner",
-    "dag",
-    "ast-parser",
-    "webgl2-radar",
-    "telemetry",
-    "automated-testing",
-    "devops"
+    "nodejs",
+    "flask",
+    "docker"
   ],
-  "author": "QuestFlow Engineering // WayPoint Team",
+  "author": "Team WayPoint - Manipal University Jaipur",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Mayank/questflow.git"
+    "url": "https://github.com/mav322/Questflow.git"
   },
   "engines": {
     "node": ">=18.0.0",

@@ -1,11 +1,5 @@
-# ==============================================================================
-# QuestFlow // SDLC Governance Microservice Orchestration Stack
-# ==============================================================================
-# Multi-container topology orchestrating the Python 3.12 Flask ML engine
-# and Node.js reverse proxy & asset cockpit.
-# ==============================================================================
-
-version: '3.8'
+# Runs the QuestFlow image (Flask API on :5000 + Node.js proxy/frontend on :3000)
+# as a single container with a named volume for SQLite persistence and a healthcheck.
 
 networks:
   questflow-net:
@@ -20,7 +14,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: questflow-governance-engine
+    container_name: questflow-app
     restart: unless-stopped
     ports:
       - "3000:3000"
